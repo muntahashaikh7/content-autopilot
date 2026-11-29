@@ -1,0 +1,78 @@
+{
+ "date": "2026-11-29",
+ "news_ai_couple_reels": [
+  "google news",
+  "truth or fake - france riots: ai photos falsely depict elderly couple 'stripped and robbed' - france 24",
+  "ai parodies mock nvidia ceo jensen huang's affair - 조선일보",
+  "chatgpt '90s photo trend: 10 best ai photo editing prompts for the viral retro look - esquire india",
+  "instagram’s viral chatgpt ’80s photo trend: how to make your own stylish and unique retro ai picture - the times of india",
+  "tom holland confirms marriage to zendaya following speculation and viral ai pics - bbc",
+  "the viral 80s ai photo trend is giving internet a serious retro makeover - india today",
+  "debunking the ai food delivery hoax that fooled reddit - platformer",
+  "fact check: ai video of white couple with two black babies in delivery room is not real -- comedy skit - yahoo",
+  "how ai helped me get 7 million views on instagram reels - entrepreneur",
+  "'it's love in the middle of a disaster': the couple who married in typhoon floods - bbc",
+  "ai videos are tricking tourists into visiting places that don’t exist. that’s just the beginning - fast company",
+  "think love island is bad? wait until you see the ai fruit version - bbc",
+  "woman marries ai-generated boyfriend, wears augmented reality smart glasses to exchange rings - people.com",
+  "watch the viral 'ad' that imagines aged elon musk, sam altman, and jeff bezos promoting a creepy energy source for ai - business insider"
+ ],
+ "news_couple_comedy": [
+  "google news",
+  "the vogue business tiktok trend tracker - vogue",
+  "mom turns texts from teenage son into an emo ballad, and it has no right to be this good - upworthy",
+  "10 fun tiktok trends for couples to try out when traveling - matador network",
+  "social media's ‘weekend lover’ trend has users commiserating about secret situationships - people.com",
+  "“couples hire me to recreate tiktok trends”: meet a full-time wedding content creator - toronto life",
+  "35 best movies to watch if you love the fake dating trope, ranked - collider",
+  "25 australian tiktok creators brands should know in 2025 - sprout social",
+  "folkestone life inspires bam! comedy couple's viral sketches - bbc",
+  "5 pinoy celebrity couples who make us laugh with their online videos - gma network",
+  "comedy couple renew vows on wild swimming tour - bbc",
+  "100 funny couples captions for instagram to share on national couples day - yourtango",
+  "25 top influencer couples taking over 2026 with billion-dollar brand empires - amra &amp; elma"
+ ],
+ "news_short_drama": [
+  "google news",
+  "wedding comedy 'the drama' is an audaciously uncomfortable affair - wbur",
+  "the drama review: to have and to scold | sight and sound - bfi",
+  "melissa mccarthy shares the 'real keys to happiness' in funny video - today.com",
+  "19 funny shows that’ll leave you in stitches - netflix",
+  "'art of leaving' off-broadway review — comedy-drama explores multigenerational marriage crises - new york theatre guide",
+  "review: \"the drama\" is a nightmare to watch and even worse to describe - blog - the film experience",
+  "how the final scene of the drama sheds light on the meaning of its big twist - time magazine",
+  "all about hannah berner's husband, fellow comedian des bishop - people.com",
+  "in the drama, zendaya’s emma is — for better &amp; for worse — unlike anything we’ve ever seen - refinery29",
+  "make ‘em laugh: the 20 best comedies on amazon prime video - entertainment weekly",
+  "unforgotten, season 5: 7 surprising facts about sanjeev bhaskar - pbs",
+  "it's not about the nail - a funny truth about marriage - video - crosswalk.com",
+  "jennifer aniston &amp; adam sandler tease murder mystery 2 in funny video call - screenrant",
+  "35 best movies about dysfunctional &amp; toxic romantic relationships - collider"
+ ],
+ "seasonal_next_60d": [
+  {
+   "event": "Christmas",
+   "date": "2026-12-25",
+   "in_days": 26,
+   "keywords": [
+    "christmas",
+    "holiday",
+    "xmas",
+    "december"
+   ]
+  },
+  {
+   "event": "New Year",
+   "date": "2027-01-01",
+   "in_days": 33,
+   "keywords": [
+    "new year",
+    "2027",
+    "2028",
+    "january",
+    "countdown"
+   ]
+  }
+ ],
+ "note": "Free sources only. _err = source failed, skipped gracefully. IG model pages need login — checked on main runtime, not here."
+}

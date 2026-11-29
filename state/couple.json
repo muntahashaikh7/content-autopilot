@@ -239,6 +239,11 @@
    "date": "2026-11-28",
    "key": "ac-remote-hide",
    "formula": "F4 angry-sweet"
+  },
+  {
+   "date": "2026-11-29",
+   "key": "birthday-forget",
+   "formula": "F1 romantic-sweet"
   }
  ]
 }
