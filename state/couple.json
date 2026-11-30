@@ -244,6 +244,11 @@
    "date": "2026-11-29",
    "key": "birthday-forget",
    "formula": "F1 romantic-sweet"
+  },
+  {
+   "date": "2026-11-30",
+   "key": "selfie-angle",
+   "formula": "F2 funny-domestic"
   }
  ]
 }
