@@ -249,6 +249,11 @@
    "date": "2026-11-30",
    "key": "selfie-angle",
    "formula": "F2 funny-domestic"
+  },
+  {
+   "date": "2026-12-01",
+   "key": "cake-share",
+   "formula": "F3 comedy-exaggeration"
   }
  ]
 }
