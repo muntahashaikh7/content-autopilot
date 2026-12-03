@@ -1,0 +1,74 @@
+{
+ "date": "2026-12-03",
+ "news_ai_couple_reels": [
+  "google news",
+  "truth or fake - france riots: ai photos falsely depict elderly couple 'stripped and robbed' - france 24",
+  "how to create gta 6-style ai photos using gemini and chatgpt: try these 5 easy prompts for instagram-worthy images - the times of india",
+  "6 best ai companion apps for couples who roleplay together - technology org",
+  "tom holland confirms marriage to zendaya following speculation and viral ai pics - bbc",
+  "1980s ai photo trend: how to create retro photos using chatgpt | step-by-step guide - the indian express",
+  "instagram’s viral chatgpt ’80s photo trend: how to make your own stylish and unique retro ai picture - the times of india",
+  "think love island is bad? wait until you see the ai fruit version - bbc",
+  "ai photos fuel conspiracy theories epstein is alive in israel - truth or fake - france 24",
+  "debunking the ai food delivery hoax that fooled reddit - platformer",
+  "fact check: ai video of white couple with two black babies in delivery room is not real -- comedy skit - yahoo",
+  "how ai helped me get 7 million views on instagram reels - entrepreneur",
+  "ai videos are tricking tourists into visiting places that don’t exist. that’s just the beginning - fast company",
+  "people are turning text message threads into fun songs using ai in a new trend on social media - nbc news",
+  "world’s most advanced ai robots get into couple’s quarrel in bizarre video - new york post"
+ ],
+ "news_couple_comedy": [
+  "google news",
+  "amanda knox defends her comedy show at edinburgh festival - nbc news",
+  "mom turns texts from teenage son into an emo ballad, and it has no right to be this good - upworthy",
+  "tamil nadu's liquor buying experience is getting a digital makeover. from thursday, customers can visit tasmace2e.in to check real-time stock at over 4,000 tasmac outlets, book and pay online, then collect their purchase from a selected shop. users must ver - instagram",
+  "10 fun tiktok trends for couples to try out when traveling - matador network",
+  "comedy couple renew vows on wild swimming tour - bbc",
+  "cakewalk or not? 5 creator couples get candid over content creation - shethepeople",
+  "100 funny couples captions for instagram to share on national couples day - yourtango",
+  "jack whitehall, joel domett and seann walsh dole out the dad jokes - daily mail"
+ ],
+ "news_short_drama": [
+  "google news",
+  "\"the drama\" is an unsettling dark comedy - the rider news",
+  "wedding comedy 'the drama' is an audaciously uncomfortable affair - wbur",
+  "'the drama' review: zendaya and robert pattinson star in a provocative wedding comedy - npr",
+  "'the drama' is a bleak comedy with no payoff - time magazine",
+  "the drama is an uneasy comedy about the limits of forgiveness - metro weekly",
+  "‘the drama’ review: kristoffer borgli’s provocative, squirm-inducing rom-com - slant magazine",
+  "'some will be appalled': the drama's horrifying twist is set to divide audiences - bbc",
+  "heather rae el moussa roasts husband tarek for creating a mess at home, and his ex-wife christina haack agrees - people.com",
+  "courtney stodden slams seinfeld’s jason alexander for rubbing phone on her chest when she was 17 - us weekly",
+  "'the drama' review: zendaya &amp; robert pattinson twist the romantic comedy into a dark moral puzzle - micropsia",
+  "frankie muniz's estranged wife responds after actor deletes initial divorce announcement: 'this world is so f--ked' - page six",
+  "kaleb cooper and charlie ireland dance to 'saturday night' in hilarious unseen wedding video - heart radio",
+  "ben shapiro. ben shapiro · original audio. - facebook",
+  "every song on ‘the drama’ soundtrack - nme"
+ ],
+ "seasonal_next_60d": [
+  {
+   "event": "Christmas",
+   "date": "2026-12-25",
+   "in_days": 22,
+   "keywords": [
+    "christmas",
+    "holiday",
+    "xmas",
+    "december"
+   ]
+  },
+  {
+   "event": "New Year",
+   "date": "2027-01-01",
+   "in_days": 29,
+   "keywords": [
+    "new year",
+    "2027",
+    "2028",
+    "january",
+    "countdown"
+   ]
+  }
+ ],
+ "note": "Free sources only. _err = source failed, skipped gracefully. IG model pages need login — checked on main runtime, not here."
+}
