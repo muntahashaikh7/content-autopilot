@@ -264,6 +264,11 @@
    "date": "2026-12-03",
    "key": "cake-share",
    "formula": "F1 romantic-sweet"
+  },
+  {
+   "date": "2026-12-04",
+   "key": "cake-share",
+   "formula": "F2 funny-domestic"
   }
  ]
 }
