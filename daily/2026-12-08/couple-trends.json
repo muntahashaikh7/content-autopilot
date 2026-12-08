@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-08",
+ "news_ai_couple_reels": [
+  "google news",
+  "truth or fake - france riots: ai photos falsely depict elderly couple 'stripped and robbed' - france 24",
+  "image of elderly couple almost naked during france riots is ai fake - bbc",
+  "creator behind viral avengers x south indian wedding crossover reel reveals the ai solutions he used - indulgexpress",
+  "kiara advani and sidharth malhotra recreate 80s bollywood magic in viral ai trend, fans compare their loo - the times of india",
+  "tom holland confirms marriage to zendaya following speculation and viral ai pics - bbc",
+  "fact check: ai video of white couple with two black babies in delivery room is not real -- comedy skit - yahoo",
+  "ai influencers are coming for your feeds - time magazine",
+  "people are turning text message threads into fun songs using ai in a new trend on social media - nbc news",
+  "6 best ai companion apps for couples who roleplay together - technology org",
+  "ai baby videos are going viral. are they cute, creepy, or cringe? - mashable sea",
+  "couple living ‘best life’ as kids enter high school, then comes the twist - newsweek",
+  "mom turns texts from teenage son into an emo ballad, and it has no right to be this good - upworthy",
+  "teri gallan 💞 couple love anthem | ai generated punjabi song - youtube",
+  "viral beach reel shows child near waves as parents film selfie video, netizens react - the indian express"
+ ],
+ "news_couple_comedy": [
+  "_err:HTTPError"
+ ],
+ "news_short_drama": [
+  "google news",
+  "\"the drama\" is an unsettling dark comedy - the rider news",
+  "‘modern family’: julie bowen and ty burrell star in funny skit for meningitis awareness - yahoo",
+  "wedding comedy 'the drama' is an audaciously uncomfortable affair - wbur",
+  "'the drama' is a half-baked comedy about wedding stress and cancel culture - npr",
+  "the drama is an uneasy comedy about the limits of forgiveness - metro weekly",
+  "‘dinks,’ improvised multi-cam comedy from marta kauffman, a go at prime video - the hollywood reporter",
+  "andy grammer and wife aijia announce they're expecting baby no. 3 with hilarious music video: 'miss barfy barf' - people.com",
+  "‘the drama’ review: kristoffer borgli’s provocative, squirm-inducing rom-com - slant magazine",
+  "'some will be appalled': the drama's horrifying twist is set to divide audiences - bbc",
+  "courtney stodden slams seinfeld’s jason alexander for rubbing phone on her chest when she was 17 - us weekly",
+  "'the drama' review: zendaya &amp; robert pattinson twist the romantic comedy into a dark moral puzzle - micropsia",
+  "frankie muniz's estranged wife responds after actor deletes initial divorce announcement: 'this world is so f--ked' - page six",
+  "kaleb cooper and charlie ireland dance to 'saturday night' in hilarious unseen wedding video - heart radio",
+  "'the drama' review: zendaya and robert pattinson star in a provocative wedding comedy - npr"
+ ],
+ "seasonal_next_60d": [
+  {
+   "event": "Christmas",
+   "date": "2026-12-25",
+   "in_days": 17,
+   "keywords": [
+    "christmas",
+    "holiday",
+    "xmas",
+    "december"
+   ]
+  },
+  {
+   "event": "New Year",
+   "date": "2027-01-01",
+   "in_days": 24,
+   "keywords": [
+    "new year",
+    "2027",
+    "2028",
+    "january",
+    "countdown"
+   ]
+  }
+ ],
+ "note": "Free sources only. _err = source failed, skipped gracefully. IG model pages need login — checked on main runtime, not here."
+}
