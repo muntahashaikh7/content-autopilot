@@ -304,6 +304,11 @@
    "date": "2026-12-11",
    "key": "cake-share",
    "formula": "F1 romantic-sweet"
+  },
+  {
+   "date": "2026-12-12",
+   "key": "stuck-jar",
+   "formula": "F2 funny-domestic"
   }
  ]
 }
