@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-13",
+ "news_ai_couple_reels": [
+  "google news",
+  "truth or fake - france riots: ai photos falsely depict elderly couple 'stripped and robbed' - france 24",
+  "how to recreate the empire state building flag trend | hindustan times - hindustan times",
+  "creator behind viral avengers x south indian wedding crossover reel reveals the ai solutions he used - indulgexpress",
+  "tom holland confirms marriage to zendaya following speculation and viral ai pics - bbc",
+  "kiara advani and sidharth malhotra recreate 80s bollywood magic in viral ai trend, fans compare their loo - the times of india",
+  "1980s ai photo trend: 10 chatgpt prompts to turn your photos retro | india news - hindustan times",
+  "ai influencers are coming for your feeds - time magazine",
+  "fact check: ai video of white couple with two black babies in delivery room is not real -- comedy skit - yahoo",
+  "ai baby videos are going viral. are they cute, creepy, or cringe? - mashable sea",
+  "meet the courageous woman bringing a 1970s ski resort back to life - forbes",
+  "mom turns texts from teenage son into an emo ballad, and it has no right to be this good - upworthy",
+  "want vintage couple portraits or selfie with srk? try these ai prompts on gemini - news18",
+  "teen couple who became parents at 17 on ‘growing up’ with their baby - newsweek",
+  "viral couple name ai photo editing | couple t-shirt name photo kaise banaye | #bing image creator - youtube"
+ ],
+ "news_couple_comedy": [
+  "google news",
+  "mom turns texts from teenage son into an emo ballad, and it has no right to be this good - upworthy",
+  "10 fun tiktok trends for couples to try out when traveling - matador network",
+  "cakewalk or not? 5 creator couples get candid over content creation - shethepeople",
+  "comedy couple renew vows on wild swimming tour - bbc",
+  "jack whitehall, joel domett and seann walsh dole out the dad jokes - daily mail"
+ ],
+ "news_short_drama": [
+  "google news",
+  "\"the drama\" is an unsettling dark comedy - the rider news",
+  "wedding comedy 'the drama' is an audaciously uncomfortable affair - wbur",
+  "'the drama' review: zendaya and robert pattinson star in a provocative wedding comedy - npr",
+  "'the drama' is a bleak comedy with no payoff - time magazine",
+  "‘dinks,’ improvised multi-cam comedy from marta kauffman, a go at prime video - the hollywood reporter",
+  "andy grammer and wife aijia announce they're expecting baby no. 3 with hilarious music video: 'miss barfy barf' - people.com",
+  "‘the drama’ review: kristoffer borgli’s provocative, squirm-inducing rom-com - slant magazine",
+  "'some will be appalled': the drama's horrifying twist is set to divide audiences - bbc",
+  "'the drama' review: zendaya &amp; robert pattinson twist the romantic comedy into a dark moral puzzle - micropsia",
+  "frankie muniz's estranged wife responds after actor deletes initial divorce announcement: 'this world is so f--ked' - page six",
+  "courtney stodden slams seinfeld’s jason alexander for rubbing phone on her chest when she was 17 - us weekly",
+  "every song on ‘the drama’ soundtrack - nme",
+  "the 'funny, moving, revealing' nicola walker sleeper hit bbc drama you need to binge this week - red magazine",
+  "melissa mccarthy shares the 'real keys to happiness' in funny video - today.com"
+ ],
+ "seasonal_next_60d": [
+  {
+   "event": "Christmas",
+   "date": "2026-12-25",
+   "in_days": 12,
+   "keywords": [
+    "christmas",
+    "holiday",
+    "xmas",
+    "december"
+   ]
+  },
+  {
+   "event": "New Year",
+   "date": "2027-01-01",
+   "in_days": 19,
+   "keywords": [
+    "new year",
+    "2027",
+    "2028",
+    "january",
+    "countdown"
+   ]
+  },
+  {
+   "event": "Ramadan",
+   "date": "2027-02-08",
+   "in_days": 57,
+   "keywords": [
+    "ramadan",
+    "eid"
+   ]
+  }
+ ],
+ "note": "Free sources only. _err = source failed, skipped gracefully. IG model pages need login — checked on main runtime, not here."
+}
