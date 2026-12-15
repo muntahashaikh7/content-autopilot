@@ -319,6 +319,11 @@
    "date": "2026-12-14",
    "key": "thermostat-war",
    "formula": "F4 angry-sweet"
+  },
+  {
+   "date": "2026-12-15",
+   "key": "charger-thief",
+   "formula": "F1 romantic-sweet"
   }
  ]
 }
