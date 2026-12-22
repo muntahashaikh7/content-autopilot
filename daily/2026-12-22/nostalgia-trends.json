@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-22",
+ "news_nostalgia": [
+  "google news",
+  "79 forgotten things that could send 90s kids straight down memory lane - bored panda",
+  "the holiday magic i grew up with in the ‘90s is something i want my kids to experience, too - parents",
+  "90s con brings nostalgia, celebrities, and childhood memories back to hartford - nbc connecticut",
+  "’90s kids swear they remember a specific line of dialogue in ‘home alone.’ it doesn’t exist. - upworthy",
+  "these 5 billboard hits defined an entire generation of ’90s kids - parade magazine",
+  "'90s christmas: traditions we're bringing back for our kids - the everymom",
+  "“memory unlocked”: ’90s kids are sharing the nostalgic family dinners they ate all the time 30 years ago that you don’t see that often anymore - buzzfeed",
+  "‘90s kids are parents now—and they’re passing these 6 lessons to gen alpha - parents",
+  "87 posts that prove the ’90s really were a completely different world - bored panda",
+  "62 things from the ’80s and ’90s that feel almost impossible to explain today - bored panda",
+  "70 ’90s things that somehow feel like they happened yesterday - bored panda",
+  "83 posts that prove the ’90s were a completely different world - bored panda",
+  "73 funny '90s memes and photos that hit different if you grew up back then (new pics) - bored panda",
+  "78 things from the ’90s that would be almost impossible to explain to kids today - bored panda"
+ ],
+ "news_retro": [
+  "google news",
+  "when nostalgia becomes a memory we never lived: the 80s ai trend - counterview",
+  "pinterest 2026 trend report: nostalgic toys are back - the mercury news",
+  "totally rad: 26 retro toys you can buy today—and kids still love - forbes",
+  "viral ai photo trend lets you create emotional ‘childhood self’ portraits; here’s how - mathrubhumi english",
+  "blast from the past: how brands are turning retro into revenue - fast company middle east",
+  "brands in india that nailed (and failed) the nostalgia craze - branding in asia",
+  "10 hilarious instagram accounts for your 2000s nostalgia fix - screenrant",
+  "after ai saree, ‘hug my younger self’ ruling instagram trends: here’s a step-by-step guide on how you can c... - bhaskar english",
+  "hug my younger self: how to create an ai image of you hugging your younger self using gemini nano banana - the times of india",
+  "a musical comeback: the trend of using old songs in new films - the new indian express",
+  "pinterest 2026 trend report: nostalgic toys are back - bestreviews",
+  "barbie houses: the nostalgia effect of an icon from our childhood coming back in trend - whoopsee"
+ ],
+ "seasonal_next_60d": [
+  {
+   "event": "Christmas",
+   "date": "2026-12-25",
+   "in_days": 3,
+   "keywords": [
+    "christmas",
+    "holiday",
+    "xmas",
+    "december"
+   ]
+  },
+  {
+   "event": "New Year",
+   "date": "2027-01-01",
+   "in_days": 10,
+   "keywords": [
+    "new year",
+    "2027",
+    "2028",
+    "january",
+    "countdown"
+   ]
+  },
+  {
+   "event": "Ramadan",
+   "date": "2027-02-08",
+   "in_days": 48,
+   "keywords": [
+    "ramadan",
+    "eid"
+   ]
+  },
+  {
+   "event": "Valentine's Day",
+   "date": "2027-02-14",
+   "in_days": 54,
+   "keywords": [
+    "valentine",
+    "love",
+    "february"
+   ]
+  }
+ ],
+ "note": "Free sources only. _err = source failed, skipped gracefully."
+}
