@@ -359,6 +359,11 @@
    "date": "2026-12-22",
    "key": "blanket-hog",
    "formula": "F4 angry-sweet"
+  },
+  {
+   "date": "2026-12-23",
+   "key": "mirror-time",
+   "formula": "F1 romantic-sweet"
   }
  ]
 }
