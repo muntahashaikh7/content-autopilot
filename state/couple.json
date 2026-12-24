@@ -364,6 +364,11 @@
    "date": "2026-12-23",
    "key": "mirror-time",
    "formula": "F1 romantic-sweet"
+  },
+  {
+   "date": "2026-12-24",
+   "key": "selective-hearing",
+   "formula": "F2 funny-domestic"
   }
  ]
 }
