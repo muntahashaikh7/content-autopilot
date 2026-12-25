@@ -1,0 +1,94 @@
+{
+ "date": "2026-12-25",
+ "news_ai_couple_reels": [
+  "google news",
+  "vows of change - the new indian express",
+  "france riots: ai photos falsely depict elderly couple 'stripped and robbed' - truth or fake - france 24",
+  "seen the viral 1980s photo trend?: here's the story behind it, how to create your own ai photos and whether... - bhaskar english",
+  "how to recreate the empire state building flag trend | hindustan times - hindustan times",
+  "ai turns 12 years of couple chats into wedding story; anthropic employee’s project goes viral - the times of india",
+  "karwa chauth 2026: 120+ captions for your festive photos, from romantic couple moments to funny reels - the economic times",
+  "creator behind viral avengers x south indian wedding crossover reel reveals the ai solutions he used - indulge express",
+  "tom holland confirms marriage to zendaya following speculation and viral ai pics - bbc",
+  "1980s ai photo trend: 10 chatgpt prompts to turn your photos retro | india news - hindustan times",
+  "navratri ai couple photo prompts 2026: 5 viral gemini prompts to create stunning garba and dandiya night looks - pratidin time",
+  "using shooglebox to help make sense of jean philanthrope and brigitte macaron - shooglebox",
+  "'it's love in the middle of a disaster': the couple who married in typhoon floods - bbc",
+  "fact check: ai video of white couple with two black babies in delivery room is not real -- comedy skit - yahoo",
+  "ai influencers are coming for your feeds - time magazine"
+ ],
+ "news_couple_comedy": [
+  "google news",
+  "ben shapiro. . the churchill joke that explains everything about this couple - facebook",
+  "she almost ran out of her pants 😂 @gabriela moura — part 1 #comedy #funny #fyp - newsbreak: local news &amp; alerts",
+  "mom turns texts from teenage son into an emo ballad, and it has no right to be this good - upworthy",
+  "top 20 couples on social media in 2027 - favikon",
+  "“bugatti challenge” revives ace hood’s 2013 hit in viral tiktok trend - celebmix",
+  "the key keyword of the youtube trend these days is summed up as 'warmness'. as a result of analyzing.. - 매일경제",
+  "10 fun tiktok trends for couples to try out when traveling - matador network",
+  "cakewalk or not? 5 creator couples get candid over content creation - shethepeople",
+  "jack whitehall, joel domett and seann walsh dole out the dad jokes - daily mail"
+ ],
+ "news_short_drama": [
+  "google news",
+  "carol burnett and harvey korman in marriage game show sketch is comedy gold - godtube.com",
+  "\"the drama\" is an unsettling dark comedy - the rider news",
+  "wedding comedy 'the drama' is an audaciously uncomfortable affair - wbur",
+  "'the drama' review: zendaya and robert pattinson star in a provocative wedding comedy - npr",
+  "dad from bbc interview shares new pics of his kids 9 years after their hilarious viral video - people.com",
+  "'the drama' is a bleak comedy with no payoff - time magazine",
+  "‘modern family’: julie bowen and ty burrell star in funny skit for meningitis awareness - yahoo",
+  "‘the drama’ review: kristoffer borgli’s provocative, squirm-inducing rom-com - slant magazine",
+  "the drama is an uneasy comedy about the limits of forgiveness - metro weekly",
+  "‘dinks,’ improvised multi-cam comedy from marta kauffman, a go at prime video - the hollywood reporter",
+  "'some will be appalled': the drama's horrifying twist is set to divide audiences - bbc",
+  "john park and baek jin kyung’s married-couple acting sparks a ‘blast’ of chemistry... “why are they so good?” - 스포츠조선",
+  "funny short video: the first couple ever to get married - boing boing",
+  "'the drama' is a half-baked comedy about wedding stress and cancel culture - npr"
+ ],
+ "seasonal_next_60d": [
+  {
+   "event": "Christmas",
+   "date": "2026-12-25",
+   "in_days": 0,
+   "keywords": [
+    "christmas",
+    "holiday",
+    "xmas",
+    "december"
+   ]
+  },
+  {
+   "event": "New Year",
+   "date": "2027-01-01",
+   "in_days": 7,
+   "keywords": [
+    "new year",
+    "2027",
+    "2028",
+    "january",
+    "countdown"
+   ]
+  },
+  {
+   "event": "Ramadan",
+   "date": "2027-02-08",
+   "in_days": 45,
+   "keywords": [
+    "ramadan",
+    "eid"
+   ]
+  },
+  {
+   "event": "Valentine's Day",
+   "date": "2027-02-14",
+   "in_days": 51,
+   "keywords": [
+    "valentine",
+    "love",
+    "february"
+   ]
+  }
+ ],
+ "note": "Free sources only. _err = source failed, skipped gracefully. IG model pages need login — checked on main runtime, not here."
+}

@@ -369,6 +369,11 @@
    "date": "2026-12-24",
    "key": "selective-hearing",
    "formula": "F2 funny-domestic"
+  },
+  {
+   "date": "2026-12-25",
+   "key": "plant-parent",
+   "formula": "F3 comedy-exaggeration"
   }
  ]
 }
