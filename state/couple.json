@@ -399,6 +399,11 @@
    "date": "2026-12-30",
    "key": "selfie-angle",
    "formula": "F4 angry-sweet"
+  },
+  {
+   "date": "2026-12-31",
+   "key": "cake-share",
+   "formula": "F1 romantic-sweet"
   }
  ]
 }
